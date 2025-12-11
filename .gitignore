@@ -1,0 +1,29 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform.lock.hcl
+*.tfplan
+terraform.tfstate.d/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Temporary files
+scripts/temp-seed.js
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment/Secrets
+.env
+.env.*
+*.pem
+*.key

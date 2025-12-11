@@ -1,0 +1,13 @@
+{
+  "name": "cosmos-aca-poc",
+  "version": "1.0.0",
+  "description": "Simple POC - Node.js on Azure Container Apps querying Cosmos DB with Managed Identity",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.0.0",
+    "@azure/identity": "^4.0.0"
+  }
+}
